@@ -27,6 +27,12 @@ export interface LoadingProps {
   soil_capacity?: number; // kPa (for footing)
 }
 
+export interface AnalysisDetail {
+  label: string;
+  value: string | number;
+  formula?: string;
+}
+
 export interface AnalysisResult {
   phi_Mn: number;
   phi_Vn: number;
@@ -38,4 +44,5 @@ export interface AnalysisResult {
   provided_as: number;
   status: 'SAFE' | 'UNSAFE';
   messages: string[];
+  details: AnalysisDetail[];
 }
