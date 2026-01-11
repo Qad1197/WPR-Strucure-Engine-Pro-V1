@@ -1,0 +1,18 @@
+
+{
+  "name": "StructEngine Pro: WPR Studio",
+  "short_name": "StructEngine",
+  "description": "Analisis Struktur SNI 2847:2019 Profesional",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1087/1087913.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
